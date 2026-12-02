@@ -9,6 +9,7 @@ Unreleased (no tags); a plain Go module (go 1.27), no tacplus floor. Copied 2026
 ## Next
 - Nothing approved yet.
 -  (#5). Agent, at Jody's request, 2026-11-06.
+- Inherited (looper#264): Retire GitHub Actions here: planning-files.yml goes to the build pipeline (looper#18) (#25), the other half of tacplus-dev/looper#18, which is approved; its approval came with it (looper#342). The looper, 2026-12-02.
 
 ## Later
 - Nothing recorded yet.
